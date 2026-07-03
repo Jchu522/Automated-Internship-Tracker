@@ -1,0 +1,22 @@
+[project]
+name = "automated-internship-tracker"
+version = "0.1.0"
+description = "Audit Gmail for internship applications and sync them to Google Sheets."
+requires-python = ">=3.11"
+dependencies = [
+  "google-api-python-client>=2.0",
+  "google-auth-oauthlib>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+internship-tracker = "internship_tracker.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,1 @@
+"""Automated internship application tracker."""

@@ -1,0 +1,12 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.pyc
+credentials.json
+config.json
+token.json
+tracker.db
+state.json
+logs/
+.env
